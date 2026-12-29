@@ -779,6 +779,18 @@
       "file": "assets/gallery/g130.webp",
       "thumb": "assets/gallery-thumbs/g130.webp",
       "alt": "Custom aluminum double gate with square lattice pattern"
+    },
+    {
+      "id": "g131",
+      "file": "assets/gallery/g131.webp",
+      "thumb": "assets/gallery-thumbs/g131.webp",
+      "alt": "Custom black headrests with embroidered SS logos"
+    },
+    {
+      "id": "g132",
+      "file": "assets/gallery/g132.webp",
+      "thumb": "assets/gallery-thumbs/g132.webp",
+      "alt": "Custom fabricated exhaust tip in black and lime green on the workbench"
     }
   ]
 }
