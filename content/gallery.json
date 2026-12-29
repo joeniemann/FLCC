@@ -64,6 +64,11 @@
   ],
   "items": [
     {
+      "photo": "g132",
+      "category": "powder",
+      "hidden": false
+    },
+    {
       "photo": "g131",
       "category": "vehicle",
       "hidden": false
